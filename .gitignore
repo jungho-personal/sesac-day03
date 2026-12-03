@@ -19,3 +19,7 @@ __pycache__/
 
 # Superpowers 플러그인이 화면 목업을 띄울 때 만드는 폴더
 .superpowers/
+
+# AI타임스 수집 결과 CSV(외부 업로드 금지)
+collect/news_aitimes.csv
+collect/news_aitimes.csv.tmp

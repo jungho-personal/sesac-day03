@@ -14,3 +14,5 @@ AGENTS.md
 .playwright-mcp/
 .streamlit/
 docs/
+collect/news_aitimes.csv
+collect/news_aitimes.csv.tmp
